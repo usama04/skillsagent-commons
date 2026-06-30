@@ -1,0 +1,19 @@
+[project]
+name = "commons"
+version = "0.2.0"
+description = "Shared API contracts, errors, and response helpers for SkillsAgent microservices"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0.0,<3.0.0",
+    "fastapi>=0.100.0",
+    "loguru>=0.7.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["commons*"]
